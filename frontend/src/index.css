@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  background: #101113;
+}
+body:has(.day) {
+  background: #f8f6f1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

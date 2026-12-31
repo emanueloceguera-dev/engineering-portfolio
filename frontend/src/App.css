@@ -1,0 +1,591 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+#eoCloud {
+  --amber: #ffad54;
+  --base: #101113;
+  --side: #17181b;
+  --text: #f7f6f4;
+  --sub: #b9b9bf;
+  --rule: #ffffff1c;
+  --panel: #1b1c20;
+  container-type: inline-size;
+  background: var(--base);
+  color: var(--text);
+  font:
+    500 14px/1.6 Manrope,
+    Segoe UI,
+    sans-serif;
+  max-width: 1420px;
+  margin: auto;
+}
+#eoCloud.day {
+  --base: #f8f6f1;
+  --text: #1d2025;
+  --side: #fff;
+  --panel: #fff;
+  --sub: #595a60;
+  --rule: #0002;
+  --amber: #ab4f07;
+}
+#eoCloud * {
+  box-sizing: border-box;
+}
+#eoCloud button,
+#eoCloud a {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0;
+}
+#eoCloud button:hover,
+#eoCloud a:hover {
+  color: var(--amber);
+}
+#eoCloud .layout {
+  display: grid;
+  grid-template-columns: 19% 1fr;
+}
+#eoCloud aside {
+  display: flex;
+  flex-direction: column;
+  padding: 28px 1.35cqw 22px;
+  background: var(--side);
+  border-right: 1px solid var(--rule);
+  gap: 24px;
+}
+#eoCloud .id {
+  text-align: center;
+  font-size: clamp(12px, 1.5cqw, 16px);
+  font-weight: 800;
+}
+#eoCloud .id small {
+  display: block;
+  color: var(--sub);
+  font-size: 11px;
+  font-weight: 500;
+}
+#eoCloud .monogram {
+  display: grid;
+  place-items: center;
+  margin: 0 auto 13px;
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  border: 1px solid #fbab5b88;
+  background: linear-gradient(145deg, #563921, #18191c 70%);
+  color: #ffb670;
+  font:
+    800 24px Manrope,
+    Arial;
+  letter-spacing: -2px;
+  box-shadow: 0 0 0 5px #faab5109;
+}
+#eoCloud nav {
+  display: grid;
+  gap: 6px;
+}
+#eoCloud nav a {
+  justify-content: flex-start;
+  padding: 10px 1cqw;
+  font-size: clamp(12px, 1.36cqw, 14px);
+  color: var(--sub);
+  border-radius: 7px;
+  gap: 9px;
+}
+#eoCloud nav a[aria-current] {
+  background: #ed922418;
+  color: var(--amber);
+  box-shadow: inset 2px 0 currentColor;
+}
+#eoCloud .social {
+  display: flex;
+  justify-content: space-around;
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid var(--rule);
+  color: var(--sub);
+}
+#eoCloud .social > * {
+  height: 40px;
+  width: 33%;
+}
+#eoCloud .main {
+  min-width: 0;
+}
+#eoCloud .hero {
+  position: relative;
+  isolation: isolate;
+  min-height: max(56cqw, min(85vh, 900px), 490px);
+  display: flex;
+  align-items: center;
+  padding: 35px 0 35px 4cqw;
+  background:
+    radial-gradient(ellipse at 84% 42%, #f9841833, transparent 56%),
+    radial-gradient(ellipse at 44% 100%, #ff8a120b, transparent 68%);
+}
+#eoCloud .hero:before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  z-index: -1;
+  background: radial-gradient(#e6ac7140 0.85px, transparent 1px) 0 0/18px 18px;
+  mask-image: linear-gradient(90deg, transparent 15%, black);
+}
+#eoCloud .copy {
+  width: 48%;
+  position: relative;
+  z-index: 1;
+}
+#eoCloud .eyebrow {
+  font:
+    500 11px/1.6 'IBM Plex Mono',
+    Consolas,
+    monospace;
+}
+#eoCloud .eyebrow {
+  color: var(--amber);
+  text-transform: uppercase;
+  letter-spacing: 1.35px;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+#eoCloud .eyebrow:before {
+  content: '';
+  width: 23px;
+  height: 1px;
+  background: currentColor;
+}
+#eoCloud h1,
+#eoCloud h2,
+#eoCloud h3,
+#eoCloud p {
+  color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+#eoCloud h1 {
+  font-size: 6cqw;
+  line-height: 1.04;
+  font-weight: 800;
+  letter-spacing: -0.065em;
+  margin: 19px 0 16px;
+}
+#eoCloud h1 span,
+#eoCloud .role {
+  color: var(--amber);
+}
+#eoCloud .role {
+  font:
+    500 clamp(13px, 1.68cqw, 18px)/1.45 'IBM Plex Mono',
+    monospace;
+  letter-spacing: -0.04em;
+}
+#eoCloud .actions {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+#eoCloud .actions .primary {
+  background: var(--amber);
+  color: var(--base);
+  font-weight: 800;
+  padding: 12px 16px;
+  border-radius: 7px;
+}
+#eoCloud .actions .primary:hover {
+  filter: brightness(1.1);
+}
+#eoCloud .stage {
+  width: 54%;
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-51%);
+}
+#eoCloud .stack {
+  width: 100%;
+  display: block;
+  overflow: visible;
+}
+#eoCloud .detail {
+  background: var(--side);
+  border-top: 1px solid var(--rule);
+  padding: 24px 4cqw 29px;
+  min-height: 196px;
+}
+#eoCloud h2 {
+  font-size: clamp(21px, 2.5cqw, 27px);
+  letter-spacing: -0.04em;
+  line-height: 1.3;
+  margin: 10px 0;
+}
+#eoCloud .detail p {
+  color: var(--sub);
+  font-size: 14px;
+  max-width: 68ch;
+}
+#eoCloud .detail button,
+#eoCloud .detail a {
+  color: var(--amber);
+  margin-top: 14px;
+  font-size: 13px;
+}
+#eoCloud .badges {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+#eoCloud .badges img {
+  width: clamp(70px, 10cqw, 100px);
+}
+#eoCloud .detail [hidden] {
+  display: none;
+}
+@container (max-width:800px) {
+  #eoCloud .layout {
+    display: block;
+  }
+  #eoCloud aside {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 3cqw;
+    border-bottom: 1px solid var(--rule);
+  }
+  #eoCloud .id {
+    font-size: 0;
+  }
+  #eoCloud .monogram {
+    margin: 0;
+    width: 39px;
+    height: 39px;
+    font-size: 17px;
+  }
+  #eoCloud .id small {
+    display: none;
+  }
+  #eoCloud nav {
+    display: flex;
+    flex: 1;
+    justify-content: space-evenly;
+    gap: 0;
+  }
+  #eoCloud nav a {
+    padding: 10px 6px;
+  }
+  #eoCloud nav svg {
+    display: none;
+  }
+  #eoCloud .social {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    width: 85px;
+  }
+  #eoCloud h1 {
+    font-size: 7.25cqw;
+  }
+  #eoCloud .hero {
+    min-height: 62cqw;
+  }
+}
+@container (max-width:600px) {
+  #eoCloud aside {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  #eoCloud .id {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-size: 14px;
+  }
+  #eoCloud nav {
+    order: 3;
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+  }
+  #eoCloud .social {
+    margin-left: auto;
+    width: 105px;
+  }
+  #eoCloud nav a {
+    font-size: 11px;
+    padding: 8px 4px;
+  }
+  #eoCloud .hero {
+    display: block;
+    padding: 35px 6% 28px;
+  }
+  #eoCloud .copy {
+    width: 100%;
+  }
+  #eoCloud h1 {
+    font-size: 13cqw;
+  }
+  #eoCloud .stage {
+    position: relative;
+    transform: none;
+    width: min(100%, 395px);
+    margin: 0 auto;
+  }
+  #eoCloud .detail {
+    padding: 24px 6%;
+  }
+}
+
+#eoCloud a.id {
+  flex-direction: column;
+  gap: 0;
+}
+#eoCloud .monogram {
+  object-fit: cover;
+}
+#eoCloud aside {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: 100dvh;
+  overflow-y: auto;
+}
+#eoCloud .social {
+  font-size: 12px;
+  gap: 9px;
+}
+#eoCloud .social button {
+  font-size: 20px;
+  line-height: 1;
+}
+#eoCloud .detail {
+  padding: clamp(34px, 4cqw, 60px) 4cqw;
+}
+#eoCloud section.detail:nth-of-type(even) {
+  background: var(--base);
+}
+#eoCloud .detail p {
+  font-size: clamp(14px, 1.45cqw, 17px);
+}
+#eoCloud .detail p + p {
+  margin-top: 10px;
+}
+#eoCloud .detail a + h2,
+#eoCloud h3 {
+  margin-top: 32px;
+}
+#eoCloud h3 {
+  margin-bottom: 7px;
+  font-size: 17px;
+}
+#eoCloud summary {
+  color: var(--amber);
+  cursor: pointer;
+  padding: 14px 0;
+}
+#eoCloud details {
+  margin-top: 10px;
+  border-block: 1px solid var(--rule);
+}
+#eoCloud details p {
+  padding-bottom: 20px;
+}
+#eoCloud .badges img {
+  height: auto;
+}
+#eoCloud .badges a:hover {
+  transform: translateY(-4px);
+}
+#eoCloud .actions a:hover {
+  opacity: 0.85;
+}
+#eoCloud a:focus-visible,
+#eoCloud button:focus-visible,
+#eoCloud summary:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 4px;
+}
+@container (max-width:800px) {
+  #eoCloud aside {
+    position: static;
+    height: auto;
+  }
+  #eoCloud .social {
+    width: 135px;
+  }
+  #eoCloud a.id {
+    flex-direction: row;
+    gap: 9px;
+  }
+}
+@container (max-width:600px) {
+  #eoCloud .social {
+    width: auto;
+  }
+  #eoCloud .social > * {
+    width: auto;
+  }
+  #eoCloud .detail {
+    padding: 32px 6%;
+  }
+  #eoCloud .id {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #eoCloud .badges a:hover {
+    transform: none;
+  }
+}
+
+#eoCloud aside {
+  z-index: 4;
+}
+
+#eoCloud .cursorTrail {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  color: var(--amber);
+  z-index: 6;
+}
+
+#eoCloud .copy .actions {
+  margin-top: 30px;
+}
+#eoCloud .eyebrow + p {
+  margin-top: 20px;
+}
+#eoCloud .job {
+  display: grid;
+  grid-template-columns: clamp(130px, 16cqw, 195px) 1fr;
+  align-items: start;
+  gap: 3cqw;
+  padding: 28px 0;
+}
+#eoCloud .job:last-child {
+  padding-bottom: 0;
+}
+#eoCloud .job + .job,
+#eoCloud .degrees div + div {
+  border-top: 1px solid var(--rule);
+}
+#eoCloud .emblem {
+  background: white;
+  border-radius: 9px;
+  padding: 12px;
+  display: grid;
+  place-items: center;
+  height: clamp(80px, 9cqw, 110px);
+}
+#eoCloud .emblem img {
+  width: 100%;
+  height: clamp(54px, 6cqw, 79px);
+  object-fit: contain;
+}
+#eoCloud .job-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3px 10px;
+}
+#eoCloud .job h2 {
+  font-size: clamp(19px, 2cqw, 25px);
+  margin: 0;
+}
+#eoCloud .job-heading span {
+  font:
+    12px 'IBM Plex Mono',
+    monospace;
+  color: var(--sub);
+}
+#eoCloud .job strong {
+  display: block;
+  margin: 6px 0 10px;
+  color: var(--amber);
+  font-weight: 600;
+}
+#eoCloud .degrees {
+  margin: 6px 0 0;
+}
+#eoCloud .degrees div {
+  padding: 19px 0;
+}
+#eoCloud .degrees div:last-child {
+  padding-bottom: 0;
+}
+#eoCloud .degrees dt {
+  font-size: clamp(17px, 1.7cqw, 21px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+#eoCloud .degrees dd {
+  margin: 3px 0 0;
+  color: var(--sub);
+  font-weight: 400;
+}
+#eoCloud .contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 30px;
+  margin-top: 18px;
+}
+#eoCloud .contact-links a {
+  margin: 0;
+  min-height: 48px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  gap: 12px;
+}
+#eoCloud .contact-links svg {
+  fill: currentColor;
+  width: 24px;
+  height: 24px;
+}
+#eoCloud .contact-links span,
+#eoCloud .contact-links a:hover {
+  color: var(--amber);
+}
+@container (max-width:600px) {
+  #eoCloud .job {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  #eoCloud .emblem {
+    width: 145px;
+    height: 70px;
+  }
+  #eoCloud .emblem img {
+    height: 48px;
+  }
+  #eoCloud .job-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  #eoCloud .hero {
+    min-height: 0;
+  }
+}
+
+#eoCloud .emblem.booz {
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  background: #23d2d7;
+  padding: 0;
+  overflow: hidden;
+}
+#eoCloud .emblem.booz img {
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
